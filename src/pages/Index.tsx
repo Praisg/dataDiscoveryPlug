@@ -50,12 +50,13 @@ const Index = () => {
           
           {/* 📝 WEEK 1: Students customize this title with their name */}
           <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-4">
-            Plug-N-Learn
+            Praise Gavi Data Hub
           </h1>
           <p className="text-xl text-slate-600 mb-2">Data Insight Engine</p>
           <p className="text-lg text-slate-500 max-w-2xl mx-auto">
             Upload your dataset and instantly discover insights, visualize trends, and explore your data with interactive charts and analytics.
           </p>
+          <p className="text-lg text-slate-500 max-w-2xl mx-auto">Built by Praise Gavi - Future Data Scientist</p>
         </div>
 
         {/* 🔧 WEEK 2: ADD YOUR PROGRESS COMPONENT HERE! */}
@@ -131,7 +132,22 @@ const Index = () => {
           </>
         )}
       </div>
+      
+      {/* 🦶 Footer Section */}
+      <footer className="bg-slate-800 text-white py-8 mt-16">
+        <div className="container mx-auto px-4">
+          <div className="text-center">
+            <p className="text-slate-300 mb-2">
+              © 2024 Praise Gavi Data Hub. All rights reserved.
+            </p>
+            <p className="text-slate-400 text-sm">
+              Built with React, TypeScript, and Tailwind CSS
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
+
   );
 };
 
