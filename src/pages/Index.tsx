@@ -19,6 +19,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import DataUpload from '@/components/DataUpload';
 import Dashboard from '@/components/Dashboard';
 import { DataRow } from '@/types/data';
+import UploadProgressSimulator from '@/components/UploadProgressSimulator';
+import InteractivePractice from '@/components/homework/InteractivePractice';
 
 // 🔧 WEEK 2: Import your UploadProgressSimulator component here
 // 🔧 WEEK 3+: Additional imports will be added as you progress
@@ -60,11 +62,12 @@ const Index = () => {
         </div>
 
         {/* 🔧 WEEK 2: ADD YOUR PROGRESS COMPONENT HERE! */}
-        {/* This is where students will add their UploadProgressSimulator component */}
-        {/* Example: */}
-        {/* <div className="mb-8">
+        <div className="mb-8">
           <UploadProgressSimulator />
-        </div> */}
+        </div>
+        <div className="mb-8">
+          <InteractivePractice />
+        </div>
 
         {data.length === 0 ? (
           <>
