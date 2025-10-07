@@ -12,12 +12,17 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";  // Fo
 import { BrowserRouter, Routes, Route } from "react-router-dom";  // For navigation between pages
 import Index from "./pages/Index";      // 🏠 Homepage component
 import NotFound from "./pages/NotFound"; // 🚫 404 error page
+import DemoCounter from "./pages/DemoCounter"; // 🎓 Instructor demo page
+import LiveSession from "./pages/LiveSession"; // 🎮 Live session playground
+import Week3Live from "./pages/Week3Live"; // 🎯 Week 3 interactive components playground
+import Week4LiveDemo from "./components/Demos/Week4LiveDemo"; 
 
 // Create a client for managing data queries (don't worry about this yet!)
 const queryClient = new QueryClient();
 
 // 🚀 Main App Component - This wraps your entire application
-const App = () => (
+function App() {
+  return (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       {/* These Toaster components handle popup notifications */}
@@ -30,15 +35,25 @@ const App = () => (
           {/* 🏠 Main route - shows your homepage */}
           <Route path="/" element={<Index />} />
           
-          {/* 🔧 WEEK 2+: Add new routes here as you build more pages */}
-          {/* Example: <Route path="/dashboard" element={<Dashboard />} /> */}
+          {/* 🎓 Instructor demo route - for live useState demonstrations */}
+          <Route path="/demo-counter" element={<DemoCounter />} />
           
+          {/* 🎮 Live session playground - interactive React examples */}
+          <Route path="/live-session" element={<LiveSession />} />
+          
+          {/* 🎯 Week 3 live playground - interactive components & user input */}
+          <Route path="/week3-live" element={<Week3Live />} />
+          
+          {/* �🔧 WEEK 4+ */}
+          <Route path="/week4-live" element={<Week4LiveDemo />} />
+
           {/* ⚠️ Catch-all route - shows 404 for unknown URLs */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
-);
+  );
+}
 
 export default App;

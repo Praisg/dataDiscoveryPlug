@@ -66,9 +66,8 @@ git --version   # Any recent version
 - **[Student Setup Guide](docs/template-setup/STUDENT_SETUP_GUIDE.md)** - How to use this template and get updates
 - **[Git Workflow Tutorial](docs/template-setup/GIT_WORKFLOW_TUTORIAL.md)** - Learn Git while building your project
 - **[Troubleshooting Guide](docs/template-setup/TROUBLESHOOTING_GUIDE.md)** - Solve common issues quickly
-- **[Week 2 Student Guide](docs/weekly-exercises/WEEK-02-STUDENT-GUIDE.md)** - State, events, and the upload simulator
 
-## 📖 What You'll Build
+## �📖 What You'll Build
 
 You're building a **professional data analysis platform** that:
 - ✅ Lets users upload CSV files

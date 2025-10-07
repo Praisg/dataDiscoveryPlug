@@ -19,8 +19,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import DataUpload from '@/components/DataUpload';
 import Dashboard from '@/components/Dashboard';
 import { DataRow } from '@/types/data';
-import UploadProgressSimulator from '@/components/UploadProgressSimulator';
-import InteractivePractice from '@/components/homework/InteractivePractice';
+// 🆕 WEEK 3: Import NameInput demo
+// import NameInput from '@/components/NameInput';
 
 // 🔧 WEEK 2: Import your UploadProgressSimulator component here
 // 🔧 WEEK 3+: Additional imports will be added as you progress
@@ -52,22 +52,24 @@ const Index = () => {
           
           {/* 📝 WEEK 1: Students customize this title with their name */}
           <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-4">
-            Praise Gavi Data Hub
+            Plug-N-Learn
           </h1>
           <p className="text-xl text-slate-600 mb-2">Data Insight Engine</p>
           <p className="text-lg text-slate-500 max-w-2xl mx-auto">
             Upload your dataset and instantly discover insights, visualize trends, and explore your data with interactive charts and analytics.
           </p>
-          <p className="text-lg text-slate-500 max-w-2xl mx-auto">Built by Praise Gavi - Future Data Scientist</p>
+          {/* 🆕 WEEK 3: Live Event Handling Demo (removed NameInput from homepage) */}
+          {/* <div className="mt-8 mb-8 flex justify-center">
+            <NameInput />
+          </div> */}
         </div>
 
         {/* 🔧 WEEK 2: ADD YOUR PROGRESS COMPONENT HERE! */}
-        <div className="mb-8">
+        {/* This is where students will add their UploadProgressSimulator component */}
+        {/* Example: */}
+        {/* <div className="mb-8">
           <UploadProgressSimulator />
-        </div>
-        <div className="mb-8">
-          <InteractivePractice />
-        </div>
+        </div> */}
 
         {data.length === 0 ? (
           <>
@@ -135,22 +137,7 @@ const Index = () => {
           </>
         )}
       </div>
-      
-      {/* 🦶 Footer Section */}
-      <footer className="bg-slate-800 text-white py-8 mt-16">
-        <div className="container mx-auto px-4">
-          <div className="text-center">
-            <p className="text-slate-300 mb-2">
-              © 2024 Praise Gavi Data Hub. All rights reserved.
-            </p>
-            <p className="text-slate-400 text-sm">
-              Built with React, TypeScript, and Tailwind CSS
-            </p>
-          </div>
-        </div>
-      </footer>
     </div>
-
   );
 };
 
